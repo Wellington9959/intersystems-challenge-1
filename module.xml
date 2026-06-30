@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="Cache" version="25">
+  <Document name="gaia-dr3-epoch-photometry-challenge.ZPM">
+    <Module>
+      <Name>gaia-dr3-epoch-photometry-challenge</Name>
+      <Version>0.1.0</Version>
+      <Description>Finds Gaia DR3 epoch photometry sources whose BP or RP flux changed by more than 100 percent over the observation period.</Description>
+      <Author>
+        <Person>spadrin</Person>
+      </Author>
+      <Packaging>module</Packaging>
+      <SourcesRoot>src</SourcesRoot>
+      <Resource Name="Challenge.CLS"/>
+    </Module>
+  </Document>
+</Export>

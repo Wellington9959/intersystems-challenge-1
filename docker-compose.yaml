@@ -1,0 +1,6 @@
+services:
+  iris:
+    build: .
+    volumes:
+      - ./data:/home/irisowner/dev/data
+      - ./output:/home/irisowner/dev/output

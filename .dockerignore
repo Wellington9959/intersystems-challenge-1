@@ -1,0 +1,11 @@
+.DS_Store
+.git
+.gitignore
+.ruff_cache
+.vscode
+__pycache__
+*.pyc
+
+data
+output
+results.csv

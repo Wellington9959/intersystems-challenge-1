@@ -1,0 +1,4 @@
+zn "USER"
+do $SYSTEM.OBJ.Import("/home/irisowner/dev/src", {"recursive":1,"extensions":"cls","compile":1})
+do ##class(Challenge).Run()
+halt

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -e
+
+cd "$(dirname "$0")"
+
+mkdir -p output
+docker compose up --build --abort-on-container-exit --exit-code-from iris >&2
+cat output/results.csv
