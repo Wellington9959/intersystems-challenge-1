@@ -4,6 +4,7 @@ Class Challenge Extends %RegisteredObject
 ClassMethod Run() [ Language = python ]
 {
     import math
+    import ssl
     import urllib.request
     from pathlib import Path
 
@@ -53,7 +54,11 @@ ClassMethod Run() [ Language = python ]
         if not path.exists():
             url = f"{base_url}/{file_name}"
             print(f"Downloading {url}")
-            urllib.request.urlretrieve(url, path)
+            ssl_ctx = ssl.create_default_context()
+            ssl_ctx.check_hostname = False
+            ssl_ctx.verify_mode = ssl.CERT_NONE
+            with urllib.request.urlopen(url, context=ssl_ctx) as response, open(path, "wb") as out_file:
+                out_file.write(response.read())
         return path
 
     def valid_fluxes(raw_array):
